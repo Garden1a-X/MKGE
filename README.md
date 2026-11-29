@@ -4,11 +4,13 @@ Official code for **Grounding User Preferences in Shared Multimodal Concepts for
 
 Ao Xu, Jinhui Huang, Wenqiang Tang, Tiehua Mei, Hongru Hou, Hengrui Chen, Jiaqing Liang, and Deqing Yang.
 
+Paper: [arXiv:2611.34436](https://arxiv.org/abs/2611.34436).
+
 Paper DOI: [10.1145/3862322.3863599](https://doi.org/10.1145/3862322.3863599). The DOI will become active after publication.
 
 Contact: [Ao Xu](mailto:axu24@m.fudan.edu.cn).
 
-This release carries forward the implementation, configurations, and prompt templates from the review repository. See [data/README.md](data/README.md) to download the released interactions and constructed knowledge graphs before running the training commands below.
+This repository provides the implementation, configurations, and prompt templates for MKGE. See [data/README.md](data/README.md) to download the released interactions and constructed knowledge graphs before running the training commands below.
 
 ## Repository Structure
 
