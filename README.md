@@ -4,9 +4,11 @@ Official code for **Grounding User Preferences in Shared Multimodal Concepts for
 
 Ao Xu, Jinhui Huang, Wenqiang Tang, Tiehua Mei, Hongru Hou, Hengrui Chen, Jiaqing Liang, and Deqing Yang.
 
-Paper: [arXiv:2611.34436](https://arxiv.org/abs/2611.34436).
+Paper: [arXiv:2611.34436](https://arxiv.org/abs/2611.34436) · [Hugging Face Papers](https://huggingface.co/papers/2611.34436).
 
 Paper DOI: [10.1145/3862322.3863599](https://doi.org/10.1145/3862322.3863599). The DOI will become active after publication.
+
+Constructed knowledge graphs: [Hugging Face Datasets](https://huggingface.co/datasets/AoXu777/MKGE).
 
 Contact: [Ao Xu](mailto:axu24@m.fudan.edu.cn).
 
